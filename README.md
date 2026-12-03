@@ -61,19 +61,30 @@ Clean the project - make clean
 
 Testing
 
-Adding two numbers      -
-Displaying registers    -
-Welcome message         -
-Adding numbers 1-100    -
-Adding a selected range -
-Checking invalid input  -
+Adding two numbers      - Pass
+Displaying registers    - Pass
+Welcome message         - Pass
+Adding numbers 1-100    - Pass
+Adding a selected range - Pass
+Checking invalid input  - Pass
 
 Evidence
 
+![Make](screenshots/w1make.png)
+![Task 1](screenshots/w1task1.png)
+![Task 1_2](screenshots/w1task1_2.png)
+![Task 2_1](screenshots/w1task2_1.png)
+![Task 2_1 fail](screenshots/w1task2_1f.png)
+![Task 2_1 fail](screenshots/w1task2_1f1.png)
+![Task 2_2](screenshots/w1task2_2.png)
+![Task 2_3](screenshots/w1task2_3.png)
+![Task 2_3](screenshots/w1task2_3p.png)
 
 
 What I learned
 
-This worksheet helped me understand how Assembly works. I learned how to perform calculations, use registers, work with arrays and repeat instructions using loops.
+This worksheet helped me understand how Assembly works and how it differs from higher level languages. 
 
-Improvements
+I learned how to perform calculations, use registers, work with arrays and repeat instructions using loops.
+
+The biggest issue I encountered was understanding how the Assembly programs work with the C driver and the input/output routines. Testing each program helped me identify whether the calculations and input checks were working as expected
